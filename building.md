@@ -4,8 +4,8 @@
 
 Download the gerber file [here](https://github.com/flinguenheld/chew/releases/tag/v0.1).
 
-The pcb is reversible, so you'll be able to build two keyboards with the minimum sold by [JLCPCB](https://jlcpcb.com/) or [PCBWAY](https://www.pcbway.com/).
-Drop the .zip in their website, select these options and keep the other on default:
+The PCB is reversible, so you'll be able to build two keyboards with the minimum sold by [JLCPCB](https://jlcpcb.com/) or [PCBWAY](https://www.pcbway.com/).
+Drop the .zip in their website, select these options and keep the others on default:
 
 | | |
 | -------- | ------- |
@@ -38,7 +38,7 @@ And to desolder, use a good solder sucker like [this one](https://www.engineerto
 
 ### Pads
 
-To have the MCUs in the correct direction, solder all pads on the pcb front side.  
+To have the MCUs in the correct direction, solder all pads on the front side of the PCB.  
 
 <div align="center">
   <img src="https://live.staticflickr.com/65535/53682076138_9c4ce3f8b3_o.jpg">
@@ -46,7 +46,7 @@ To have the MCUs in the correct direction, solder all pads on the pcb front side
 
 Apply some flux and put your solder pen on the largest pad part (with tilt!).  
 Then add some solder iron on the smallest pad part.  
-Do it on your two PCBs.
+Do it on both PCBs.
 
 <div align="center">
   <img src="https://live.staticflickr.com/65535/53680986627_942d13c113_o.jpg">
@@ -57,7 +57,7 @@ Do it on your two PCBs.
 #### Sockets
 
 The best choice for the controllers is to use sockets.  
-If you have a doubt, trust me or read this article on [splitkb](https://docs.splitkb.com/hc/en-us/articles/360011091759-Why-would-I-want-to-socket-my-microcontroller).
+If you have any doubts, trust me or read this article on [splitkb](https://docs.splitkb.com/hc/en-us/articles/360011091759-Why-would-I-want-to-socket-my-microcontroller).
 
 <div align="center">
   <img src="https://live.staticflickr.com/65535/53680986602_7a7e5663b5_o.jpg">
@@ -65,13 +65,13 @@ If you have a doubt, trust me or read this article on [splitkb](https://docs.spl
 
 Cut and insert them in their holes.  
 Then use tape to maintain the position.  
-Try to be as vertical as possible.  
+Try to keep it as vertical as possible.  
  
 <div align="center">
   <img src="https://live.staticflickr.com/65535/53682215084_e6549ce5dc_o.jpg">
 </div>
 
-Turn the PCBs over, apply some flux and solder all pins.  
+Turn the PCBs over, apply some flux and solder all the pins.  
 
 <div align="center">
   <img src="https://live.staticflickr.com/65535/53681851601_213bcabe87_o.jpg">
@@ -83,8 +83,8 @@ Once it's done, turn the PCBs over again and use a needle to break through the t
   <img src="https://live.staticflickr.com/65535/53682308890_76a5754d5f_o.jpg">
 </div>
 
-Now, stay cool and insert a pin in all sockets.  
-Do it gently with your nail's back. (you'll probably fail several of them 😅)  
+Now, stay cool and insert a pin in all the sockets.  
+Do it gently with the flat side of your nail. (you'll probably fail several of them 😅)  
 
 <div align="center">
   <img src="https://live.staticflickr.com/65535/53680986572_1724437f10_o.jpg">
@@ -93,16 +93,16 @@ Do it gently with your nail's back. (you'll probably fail several of them 😅)
 
 #### MCUs
 
-It's recommanded to flash the controllers one time before soldering.  
-See the [Firmware flashing section to do it](https://github.com/flinguenheld/chew/wiki/firmware)
-Then place them.  
+It's recommanded to flash the controllers once before soldering.  
+See the [Firmware flashing section](https://github.com/flinguenheld/chew/wiki/firmware) to do it.  
+Then place them as picture below.  
 
 
 <div align="center">
   <img src="https://live.staticflickr.com/65535/53681851626_8ab49713ef_o.jpg">
 </div>
 
-Maintain a pressure on the controller and solder all pins.
+Maintain pressure on the controller and solder all its pins.
 
 <div align="center">
   <img src="https://live.staticflickr.com/65535/53682215109_a98066d47f_o.jpg">
@@ -110,10 +110,10 @@ Maintain a pressure on the controller and solder all pins.
 
 #### Remove
 
-Once again, for this step, stay calm and remove gently the controllers.  
-Try to stay vertical as long as you're pulling.  
-In fact it's almost impossible so some pins are going to be bent, it's ok though.  
-Remove the tape but don't reintroduce them right now.  
+Once again, for this step, stay calm and remove the controllers gently.  
+Try to pull it vertically all the time.  
+In fact it's almost impossible, so some pins are going to be bent, it's ok though.  
+Remove the tape but don't reattach them right now.  
 
 <div align="center">
   <img src="https://live.staticflickr.com/65535/53680986657_84d7c43e69_o.jpg">
@@ -122,7 +122,7 @@ Remove the tape but don't reintroduce them right now.
 
 ### Jacks
 
-The hardest is done, now place the jacks, maintain them with some tape if needed and solder.  
+The hardest part is done, now place the jacks in their holes, maintain them with some tape if needed and solder them.  
 
 <div align="center">
   <img src="https://live.staticflickr.com/65535/53680986562_5dca837b4b_o.jpg">
@@ -134,9 +134,9 @@ The hardest is done, now place the jacks, maintain them with some tape if needed
 
 ### Hotswap sockets
 
-The PCB allow you to solder your swithes or use hotswap sockets (be careful to buy the Choc V1 version).  
+The PCBs allow you to solder your switches or use hotswap sockets (be careful to buy the Choc V1).  
 
-As usual, apply some flux, put hotswap in place, insert your pen in one side and add some iron.  
+As usual, apply some flux, put the hotswap in place, insert your pen in one side and add some iron.  
 Maintain the socket in position with your finger while the iron is still liquid.  
 And do that 68 times.  
 
@@ -172,7 +172,7 @@ Scrub and don't forget the controllers !
 
 ## Backplates
 
-You can use your PCBs like that or mount the two beautiful backplates 🤩.  
+You can use your PCBs as they are or mount the two beautiful backplates 🤩.  
 This part is up to you, I personally found a compromise with:
 
 - 8mm screws ø2
@@ -209,7 +209,7 @@ My purpose was to have the [tenting puck](https://splitkb.com/collections/keyboa
 
 ## Switches
 
-Insert controllers, switches and keycaps !  
+Insert the controllers, switches and keycaps !  
 
 <div align="center">
   <img src="https://live.staticflickr.com/65535/53682215059_a8ccbcbfd3_o.jpg">
