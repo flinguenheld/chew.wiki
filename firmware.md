@@ -21,8 +21,8 @@ To compile and flash, use the command:
 
 `qmk compile && qmk flash`
 
-If it's the first time you're flashing your controller, maintain the **boot** button and plug the usb cable in.  
-Otherwise, press twice the **reset** button.  
+If it's the first time you're flashing your controller, hold down the **boot** button and plug in the usb cable.  
+Otherwise, press the **reset** button twice.  
 
 The controller should appear in your file explorer.  
 Click on it when the QMK command is waiting for the access.  
@@ -38,9 +38,9 @@ To distinguish who's the master/slave and its left/right sides, you have two opt
 #### SPLIT_USB_DETECT
 
 *(This is the default method)*  
-QMK detects automatically which controller is the master on boot (those which is plugged-in).  
+QMK detects automatically which controller is the master on boot (the one which is plugged-in).  
 
-The handness can be define with the [EEPROM](https://docs.qmk.fm/#/feature_split_keyboard?id=handedness-by-eeprom) method :  
+The handedness can be defined with the [EEPROM](https://docs.qmk.fm/#/feature_split_keyboard?id=handedness-by-eeprom) method :  
 Move into your keymap folder and flash both sides with these commands:
 
 `qmk compile && qmk flash -bl uf2-split-left`  
@@ -50,7 +50,7 @@ As explained in the documentation, *"This method sets the keyboard’s handednes
 So you only have to do this once.
 
 ###### Caveat:
-On cold computer boot, the keyboard start could fail even if the watchdog is enabled *(enabled by default)*.  
+On cold computer boot, the keyboard start could fail even if the watchdog is enabled *(it is enabled by default)*.  
 In this case, you can increase the split timeout value:   
 
 ```
@@ -59,14 +59,14 @@ In this case, you can increase the split timeout value:
 ```
 
 Try to find a value which works for you.  
-Unfortunately, due to this, you may not be able to have access to the bios.  
+Unfortunately, due to this, you may not be able to access the bios.  
 
 #### VBUS
 
 This method uses a pin which is active only on one side.  
-The master detection and handeness are static.
+The master detection and handedness are static.
 
-Add this lines in your **config.h** :
+Add these lines in your **config.h** :
 
 ```
 #undef EE_HANDS
