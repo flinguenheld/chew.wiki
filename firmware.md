@@ -33,21 +33,13 @@ Click on it when the QMK command is waiting for the access.
 
 ## Handedness
 
-To distinguish who's the master/slave and its left/right sides, you have two options:
+The left side is automatically detected.  
+However, to distinguish who's the master/slave side, you have two options with both pros and cons:
 
 #### SPLIT_USB_DETECT
 
 *(This is the default method)*  
 QMK detects automatically which controller is the master on boot (the one which is plugged-in).  
-
-The handedness can be defined with the [EEPROM](https://docs.qmk.fm/#/feature_split_keyboard?id=handedness-by-eeprom) method :  
-Move into your keymap folder and flash both sides with these commands:
-
-`qmk compile && qmk flash -bl uf2-split-left`  
-`qmk compile && qmk flash -bl uf2-split-right`
-
-As explained in the documentation, *"This method sets the keyboard’s handedness by setting a flag in the persistent storage"*.  
-So you only have to do this once.
 
 ###### Caveat:
 On cold computer boot, the keyboard start could fail even if the watchdog is enabled *(it is enabled by default)*.  
@@ -64,19 +56,16 @@ Unfortunately, due to this, you may not be able to access the bios.
 #### VBUS
 
 This method uses a pin which is active only on one side.  
-The master detection and handedness are static.
+The master role is static.
 
 Add these lines in your **config.h** :
 
 ```
-#undef EE_HANDS
 #undef SPLIT_USB_DETECT
 // On the left --
 #define USB_VBUS_PIN GP10
-#define SPLIT_HAND_PIN GP10
 // Or on the right --
 // #define USB_VBUS_PIN GP12
-// #define SPLIT_HAND_PIN GP12
   
 ```
 ###### Caveat:
