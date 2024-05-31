@@ -1,6 +1,7 @@
 Welcome to the chew wiki!
 
-- [Build](https://github.com/flinguenheld/chew/wiki/building)
+- [Building split](https://github.com/flinguenheld/chew/wiki/building)
+- [Building mono](https://github.com/flinguenheld/chew/wiki/building_mono)
 - [Firmware](https://github.com/flinguenheld/chew/wiki/firmware)
 
 <div align="center" style="margin: 30px;">
