@@ -1,5 +1,9 @@
 # Building
 
+<div align="center" style="margin: 30px;">
+  <img src="https://github.com/flinguenheld/chew/blob/main/images/squirrel_brown.png?raw=true">
+</div>
+
 ## Print the pcb
 
 Download the gerber file [here](https://github.com/flinguenheld/chew/releases/tag/v0.1).
@@ -20,9 +24,7 @@ Drop the .zip in their website, select these options and keep the others on defa
 (The most beautiful is blue + ENIG)  
 Pay and wait.
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682076133_345af256db_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53682076133_345af256db_o.jpg)
 
 <div align="center" style="margin: 30px;">
   <img src="https://github.com/flinguenheld/chew/blob/main/images/carrots.png?raw=true">
@@ -40,17 +42,13 @@ And to desolder, use a good solder sucker like [this one](https://www.engineerto
 
 To have the MCUs in the correct direction, solder all pads on the front side of the PCB.  
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682076138_9c4ce3f8b3_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53682076138_9c4ce3f8b3_o.jpg)
 
 Apply some flux and put your solder pen on the largest pad part (with tilt!).  
 Then add some solder iron on the smallest pad part.  
 Do it on both PCBs.
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53680986627_942d13c113_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53680986627_942d13c113_o.jpg)
 
 ### MCUs
 
@@ -59,37 +57,26 @@ Do it on both PCBs.
 The best choice for the controllers is to use sockets.  
 If you have any doubts, trust me or read this article on [splitkb](https://docs.splitkb.com/hc/en-us/articles/360011091759-Why-would-I-want-to-socket-my-microcontroller).
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53680986602_7a7e5663b5_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53680986602_7a7e5663b5_o.jpg)
 
 Cut and insert them in their holes.  
 Then use tape to maintain the position.  
 Try to keep it as vertical as possible.  
  
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682215084_e6549ce5dc_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53682215084_e6549ce5dc_o.jpg)
 
 Turn the PCBs over, apply some flux and solder all the pins.  
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53681851601_213bcabe87_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53681851601_213bcabe87_o.jpg)
 
 Once it's done, turn the PCBs over again and use a needle to break through the tape on each hole.  
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682308890_76a5754d5f_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53682308890_76a5754d5f_o.jpg)
 
 Now, stay cool and insert a pin in all the sockets.  
 Do it gently with the flat side of your nail. (you'll probably fail several of them 😅)  
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53680986572_1724437f10_o.jpg">
-</div>
-
+![chew](https://live.staticflickr.com/65535/53680986572_1724437f10_o.jpg)
 
 #### MCUs
 
@@ -98,15 +85,11 @@ See the [Firmware flashing section](https://github.com/flinguenheld/chew/wiki/fi
 Then place them as picture below.  
 
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53681851626_8ab49713ef_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53681851626_8ab49713ef_o.jpg)
 
 Maintain pressure on the controller and solder all its pins.
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682215109_a98066d47f_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53682215109_a98066d47f_o.jpg)
 
 #### Remove
 
@@ -115,22 +98,14 @@ Try to pull it vertically all the time.
 In fact it's almost impossible, so some pins are going to be bent, it's ok though.  
 Remove the tape but don't reattach them right now.  
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53680986657_84d7c43e69_o.jpg">
-</div>
-
+![chew](https://live.staticflickr.com/65535/53680986657_84d7c43e69_o.jpg)
 
 ### Jacks
 
 The hardest part is done, now place the jacks in their holes, maintain them with some tape if needed and solder them.  
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53680986562_5dca837b4b_o.jpg">
-</div>
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682215054_4b57f26ef9_o.jpg">
-</div>
-
+![chew](https://live.staticflickr.com/65535/53680986562_5dca837b4b_o.jpg)
+![chew](https://live.staticflickr.com/65535/53682215054_4b57f26ef9_o.jpg)
 
 ### Hotswap sockets
 
@@ -140,17 +115,9 @@ As usual, apply some flux, put the hotswap in place, insert your pen in one side
 Maintain the socket in position with your finger while the iron is still liquid.  
 And do that 68 times.  
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682076113_0bfa7c0148_o.jpg">
-</div>
-
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53681851631_38db943853_o.jpg">
-</div>
-
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682076098_72ef11b745_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53682076113_0bfa7c0148_o.jpg)
+![chew](https://live.staticflickr.com/65535/53681851631_38db943853_o.jpg)
+![chew](https://live.staticflickr.com/65535/53682076098_72ef11b745_o.jpg)
 
 <div align="center" style="margin: 30px;">
   <img src="https://github.com/flinguenheld/chew/blob/main/images/carrots.png?raw=true">
@@ -162,9 +129,7 @@ Time to wash !
 Remove all the flux and iron spots with a toothbrush and the isopropyl alcohol.  
 Scrub and don't forget the controllers !
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682308900_6c29159e9a_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53682308900_6c29159e9a_o.jpg)
 
 <div align="center" style="margin: 30px;">
   <img src="https://github.com/flinguenheld/chew/blob/main/images/carrots.png?raw=true">
@@ -180,27 +145,14 @@ This part is up to you, I personally found a compromise with:
 - 1.6mm bolts
 - 4mm EVA foam
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53680986677_ca7ac68678_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53680986677_ca7ac68678_o.jpg)
 
 My purpose was to have the [tenting puck](https://splitkb.com/collections/keyboard-parts/products/tenting-puck) slightly above the plate.  
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53680986682_0b4f58342e_o.jpg">
-</div>
-
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682076153_e241d4c624_o.jpg">
-</div>
-
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682308995_6164645e4b_o.jpg">
-</div>
-
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682308990_dda30867cb_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53680986682_0b4f58342e_o.jpg)
+![chew](https://live.staticflickr.com/65535/53682076153_e241d4c624_o.jpg)
+![chew](https://live.staticflickr.com/65535/53682308995_6164645e4b_o.jpg)
+![chew](https://live.staticflickr.com/65535/53682308990_dda30867cb_o.jpg)
 
 
 <div align="center" style="margin: 30px;">
@@ -211,15 +163,9 @@ My purpose was to have the [tenting puck](https://splitkb.com/collections/keyboa
 
 Insert the controllers, switches and keycaps !  
 
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682215059_a8ccbcbfd3_o.jpg">
-</div>
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53682308865_ce37a2623e_o.jpg">
-</div>
-<div align="center">
-  <img src="https://live.staticflickr.com/65535/53681851586_c9fab11855_o.jpg">
-</div>
+![chew](https://live.staticflickr.com/65535/53682215059_a8ccbcbfd3_o.jpg)
+![chew](https://live.staticflickr.com/65535/53682308865_ce37a2623e_o.jpg)
+![chew](https://live.staticflickr.com/65535/53681851586_c9fab11855_o.jpg)
 
 <div align="center" style="margin: 30px;">
   <img src="https://github.com/flinguenheld/chew/blob/main/images/hazelnuts.png?raw=true">

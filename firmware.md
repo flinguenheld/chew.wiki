@@ -1,13 +1,11 @@
 # Firmware
 
-**Waiting for the PR**
-
 Chew is running on [QMK](https://qmk.fm/).  
 
 You can see my keymap [here](https://github.com/flinguenheld/chew_keymap?tab=readme-ov-file) and use it to create yours.  
 
 <div align="center" style="margin: 30px;">
-  <img src="https://github.com/flinguenheld/chew/blob/main/images/carrots.png?raw=true">
+  <img src="https://github.com/flinguenheld/chew/blob/main/images/sausages.png?raw=true">
 </div>
 
 ## Flashing
@@ -15,11 +13,20 @@ You can see my keymap [here](https://github.com/flinguenheld/chew_keymap?tab=rea
 To flash your controllers, you need QMK. So follow the [QMK setup tutorial](https://docs.qmk.fm/#/newbs_getting_started).  
 Then open a terminal and move to the chew default keymap folder.  
 
-`cd ~/qmk_firmware/keyboards/chew/keymaps/default`
+```
+  cd ~/qmk_firmware/keyboards/chew/keymaps/default
+```
+  
+```
+  cd ~/qmk_firmware/keyboards/chew_mono/keymaps/default
+```
+
 
 To compile and flash, use the command:  
 
-`qmk compile && qmk flash`
+```
+  qmk compile && qmk flash
+```
 
 If it's the first time you're flashing your controller, hold down the **boot** button and plug in the usb cable.  
 Otherwise, press the **reset** button twice.  
@@ -30,6 +37,8 @@ Click on it when the QMK command is waiting for the access.
 <div align="center" style="margin: 30px;">
   <img src="https://github.com/flinguenheld/chew/blob/main/images/carrots.png?raw=true">
 </div>
+
+# Split version
 
 ## Handedness
 
