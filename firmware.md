@@ -11,7 +11,7 @@ With this file, you can add/modify layers, combos and the leader key combination
 
 
 <div align="center" style="margin: 30px;">
-  <img width="100px" src="https://github.com/flinguenheld/rusty_chew/blob/main/images/crab_coffee.png?raw=true">
+  <img src="https://github.com/flinguenheld/rusty_chew/blob/main/images/crab_coffee.png?raw=true">
 </div>
 
 
