@@ -80,7 +80,7 @@ Do it gently with the flat side of your nail. (you'll probably fail several of t
 
 #### MCUs
 
-It's recommanded to flash the controllers once before soldering.  
+It's recommended to flash the controllers once before soldering.  
 See the [Firmware flashing section](https://github.com/flinguenheld/chew/wiki/firmware) to do it.  
 Then place them as picture below.  
 
@@ -90,6 +90,13 @@ Then place them as picture below.
 Maintain pressure on the controller and solder all its pins.
 
 ![chew](https://live.staticflickr.com/65535/53682215109_a98066d47f_o.jpg)
+
+The pictures display the RP2040-zero controller, you can instead use the [Gemini controller](https://github.com/0xCB-dev/0xCB-Gemini) which includes a VBus detection.  
+The soldering steps are the same except that you have to activate the [Vbus option](https://docs.keeb.supply/0xcb-gemini/guide/#split-capability).  
+On the controller back, you have to solder a pad.  
+
+![gemini](https://docs.keeb.supply/0xcb-gemini/guide/VBUS_hu7de4b04050e89850f041cb7497102189_2042133_1536x0_resize_q75_h2_box_3.webp)
+
 
 #### Remove
 
