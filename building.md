@@ -102,7 +102,8 @@ On the controller back, you have to solder a pad.
 
 Once again, for this step, stay calm and remove the controllers gently.  
 Try to pull it vertically all the time.  
-In fact it's almost impossible, so some pins are going to be bent, it's ok though.  
+It's way easier with a universal spanner and a piece of fabric to protect the controller.  
+Otherwise it's almost impossible to not bend some pins, it's ok though.  
 Remove the tape but don't reattach them right now.  
 
 ![chew](https://live.staticflickr.com/65535/53680986657_84d7c43e69_o.jpg)
