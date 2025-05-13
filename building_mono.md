@@ -115,6 +115,22 @@ Remove the tape but don't reattach them right now.
 
 [![Chew mono](https://live.staticflickr.com/65535/53759239637_24e95c0596_b.jpg)](https://live.staticflickr.com/65535/53759239637_24e95c0596_b.jpg)  
 
+### Buzzers
+
+Yes, you can add buzzers on the Chew (from version 0.2)!  
+This [piezo buzzer](https://files.keeb.supply/products/piezobuzzer/datasheet.pdf) doesn't have any side so choose the orientation that you prefer.  
+Then:  
+  - Flip the PCB to work on the back side.
+  - Add some flux.
+  - Add a little bit of solder iron on one pad.
+  - Then, maintain the buzzer with a pair tweezers while you re-melt the solder iron on the pad.
+  - Solder the other pad.
+  - Solder the first one again to make it neat.
+
+![chew](https://live.staticflickr.com/65535/54517198258_8d54d69c79_o.jpg)
+![chew](https://live.staticflickr.com/65535/54517287645_43bc62457e_o.jpg)
+![chew](https://live.staticflickr.com/65535/54517287640_abb6d9506a_o.jpg)
+
 ### Hotswap sockets
 
 The PCBs allow you to solder your switches or use hotswap sockets (be careful to buy the Choc V1).  
