@@ -23,19 +23,11 @@ You can see my keymap [here](https://github.com/flinguenheld/chew_keymap?tab=rea
 ### Flashing
 
 To flash your controllers, you have to install QMK. So follow the [QMK setup tutorial](https://docs.qmk.fm/#/newbs_getting_started).  
-
-I'm waiting for the merge of my PR in QMK so today you have to use [my fork](https://github.com/flinguenheld/qmk_firmware_flo) and the branch **Chew_folders**.
-
-```
-    git clone https://github.com/flinguenheld/qmk_firmware_flo
-    git checkout Chew_folders
-```
-
 Then move into one of this folders :  
 
 ```
-    cd ~/qmk_firmware_flo/keyboards/chew/split/keymaps/
-    cd ~/qmk_firmware_flo/keyboards/chew/mono/keymaps/
+    cd ~/qmk_firmware/keyboards/chew/split/keymaps/
+    cd ~/qmk_firmware/keyboards/chew/mono/keymaps/
 ```
 
 Press twice the **reset** button or maintain the **boot** button and plug the usb cable in, the controller should appear in your file explorer.  
